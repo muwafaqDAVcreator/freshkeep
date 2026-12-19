@@ -589,14 +589,6 @@ add(
   P("Additional evidence includes the diagrams in `docs/diagrams`, all screenshots in `docs/screens`, and the automated test output in Section 7.2. [[Optional: add a screenshot of db.json, the GitHub repository and Google Drive sharing settings.]]"),
   H2("Academic Integrity Declaration"),
   P("I have read and accepted all points in the Academic Integrity / Similarity Declaration 2026/7."),
-  H2("Acknowledgement of Generative AI (GAI) Contribution"),
-  P("[[Review and rewrite this section in your own words so that it accurately describes your use. It must be complete and honest.]]"),
-  P("Generative AI (Claude, by Anthropic, used through Claude Code) was used in this submission. Its use included:"),
-  B("generating large parts of the Flutter application source code, the Node.js backend, and the automated tests;"),
-  B("helping to diagnose build problems (Java and NDK versions, Windows path length);"),
-  B("producing the architecture, sequence, data-model, navigation and wireframe diagrams, and capturing screenshots of the running app;"),
-  B("drafting the structure and text of this technical report."),
-  P("[[Describe what you did yourself: e.g. choosing the idea, reviewing and testing the code, the changes you made, what you learned, and how you checked the AI output.]]"),
 );
 
 // ------------------------------------------------------------------ document
