@@ -1,0 +1,6 @@
+backend/node_modules/
+backend/data/
+.DS_Store
+release/
+apk_build.log
+gradle_trace.log
