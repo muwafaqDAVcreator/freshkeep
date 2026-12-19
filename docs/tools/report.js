@@ -537,7 +537,7 @@ add(
 // ---------- 9 version control
 add(
   H1("9. Version Control"),
-  P("The project is managed with Git, and the repository is published at [[https://github.com/<your-account>/freshkeep]]. Work was committed in logical steps that follow the architecture: backend first, then models, the data layer, view models, screens and tests. Generated files (build output, node_modules, the local database and the APK) are excluded with .gitignore."),
+  P("The project is managed with Git, and the repository is published at https://github.com/muwafaqDAVcreator/freshkeep. Work was committed in logical steps that follow the architecture: backend first, then models, the data layer, view models, screens and tests. Generated files (build output, node_modules, the local database and the APK) are excluded with .gitignore."),
   table(["Commit", "Message"], [
     ["63bdf4c", "Add Node/Express REST API with JWT auth, CRUD, sync and conflict handling"],
     ["7ba3784", "Scaffold Flutter app with theme, constants, validators and data models"],
@@ -581,7 +581,7 @@ add(
   H2("Appendix B - Release APK"),
   P("Google Drive link (Anyone with the link - Viewer): [[paste APK link]]  (file: FreshKeep-v1.0.0.apk, 50.2 MB)"),
   H2("Appendix C - Source code"),
-  P("Repository: [[https://github.com/<your-account>/freshkeep]]"),
+  P("Repository: https://github.com/muwafaqDAVcreator/freshkeep"),
   P("To run: `cd backend && npm install && npm start`, then `cd app && flutter run`. On a real phone, open Server settings on the login screen and enter `http://<PC-IP>:3000`."),
   H2("Appendix D - Final presentation"),
   P("Google Drive link (Anyone with the link - Viewer): [[paste presentation link]]"),
